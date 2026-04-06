@@ -1,0 +1,71 @@
+.gallery-filter button, .gallery-filter{
+    background: none;
+    border: none;
+    padding: 8px 10px;
+    text-align: center;
+    margin: 0;
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: 550;
+    color: var(--titleColor);
+}
+
+ button {
+    outline: none !important;
+    text-decoration: none;
+    box-shadow: none;
+    transition: all .3s ease-in-out;
+}
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-left: 30px;
+}
+
+.gallery-card {
+  width: calc(33.333% - 15px); /* 3 columns */
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 0; /* remove extra spacing */
+  position: relative;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 400px; /* desktop height */
+  object-fit: cover; /* crop to fill without distortion */
+  display: block;
+}
+
+/* Medium devices (tablets) */
+@media (max-width: 900px) {
+  .gallery-card img {
+    height: 250px;
+  }
+}
+
+/* Small devices (mobile phones) */
+@media (max-width: 600px) {
+  .gallery-card img {
+    height: 150px;
+  }
+}
+
+.gallery-filter button {
+  margin-right: 8px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+  transition: all 0.3s;
+}
+
+.gallery-filter button.active {
+  background-color: #3f51b5; /* Material primary color */
+  color: white;
+  border-color: #3f51b5;
+}
+
+.gallery-filter button:hover {
+  background-color: #e0e0e0;
+}
+

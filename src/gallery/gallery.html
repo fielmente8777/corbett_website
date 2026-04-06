@@ -1,0 +1,118 @@
+
+<!-- Inner Banner -->
+<section class="inner__banner">
+	<img class="sec__bg" src="images/gallery-banner.jpg" alt="">
+	<div class="banner_cap">
+		<div class="container">
+			<h1>Gallery</h1>
+		</div>
+	</div>
+</section>
+<div class="spacer" style="height: 50px;"></div>
+<div class="gallery-filter">
+  <button
+    mat-button
+    *ngFor="let cat of categories"
+	[class.active]="selectedCategory === cat"
+    (click)="selectCategory(cat)"
+  >
+    {{ cat }}
+  </button>
+</div>
+
+<div class="gallery-grid">
+  <mat-card
+    *ngFor="let img of filteredImages"
+    class="gallery-card"
+  >
+    <img [src]="img.src" [alt]="img.alt" />
+  </mat-card>
+</div>
+<div class="spacer" style="height: 50px;"></div>
+
+<!-- <section class="maingallery__sec pt-120 pb-80">
+		<div class="container">
+			<div class="gallery-filter">
+				<a href="#" class="active">Halls</a>
+				<a href="#">Kitchen</a>
+				<a href="#">Lobby</a>
+				<a href="#">Pool</a>
+				<a href="#">Room</a>
+				<a href="#">Water Park</a>
+				<a href="#">Adventure Activities</a>
+				<a href="#">Kid Play Zone</a>
+				<a href="#">Kid Play Zone</a>
+			</div>
+			<div class="row g-3 gallery-container" data-masonry='{"percentPosition": true }'>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/hall-img1.jpg"><img src="images/hall-img1.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/hall-img2.jpg"><img src="images/hall-img2.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/hall-img3.jpg"><img src="images/hall-img3.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/hall-img4.jpg"><img src="images/hall-img4.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/hall-img5.jpg"><img src="images/hall-img5.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/kitchen-img1.jpg"><img src="images/kitchen-img1.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/kitchen-img2.jpg"><img src="images/kitchen-img2.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/kitchen-img3.jpg"><img src="images/kitchen-img3.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/kitchen-img4.jpg"><img src="images/kitchen-img4.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/kitchen-img5.jpg"><img src="images/kitchen-img5.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/kitchen-img6.jpg"><img src="images/kitchen-img6.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/kitchen-img7.jpg"><img src="images/kitchen-img7.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img1.jpg"><img src="images/lobby-img1.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img2.jpg"><img src="images/lobby-img2.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img3.jpg"><img src="images/lobby-img3.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img4.jpg"><img src="images/lobby-img4.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img5.jpg"><img src="images/lobby-img5.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img6.jpg"><img src="images/lobby-img6.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img7.jpg"><img src="images/lobby-img7.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img8.jpg"><img src="images/lobby-img8.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/lobby-img9.jpg"><img src="images/lobby-img9.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/pool-img01.jpg"><img src="images/pool-img01.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/pool-img02.jpg"><img src="images/pool-img02.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/pool-img03.jpg"><img src="images/pool-img03.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/pool-img04.jpg"><img src="images/pool-img04.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img1.jpg"><img src="images/room-img1.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img2.jpg"><img src="images/room-img2.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img3.jpg"><img src="images/room-img3.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img4.jpg"><img src="images/room-img4.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img5.jpg"><img src="images/room-img5.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img6.jpg"><img src="images/room-img6.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img7.jpg"><img src="images/room-img7.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img8.jpg"><img src="images/room-img8.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img9.jpg"><img src="images/room-img9.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img10.jpg"><img src="images/room-img10.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img11.jpg"><img src="images/room-img11.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img12.jpg"><img src="images/room-img12.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img13.jpg"><img src="images/room-img13.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/room-img14.jpg"><img src="images/room-img14.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/water-park-img1.jpg"><img src="images/water-park-img1.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/water-park-img2.jpg"><img src="images/water-park-img2.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/water-park-img3.jpg"><img src="images/water-park-img3.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/water-park-img4.jpg"><img src="images/water-park-img4.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/water-park-img5.jpg"><img src="images/water-park-img5.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img1.jpg"><img src="images/mgallery-img1.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img5.jpg"><img src="images/mgallery-img5.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img3.jpg"><img src="images/mgallery-img3.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img11.jpg"><img src="images/mgallery-img11.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img2.jpg"><img src="images/mgallery-img2.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img9.jpg"><img src="images/mgallery-img9.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img7.jpg"><img src="images/mgallery-img7.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img10.jpg"><img src="images/mgallery-img10.jpg" alt=""></a></div>
+
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img8.jpg"><img src="images/mgallery-img8.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/mgallery-img4.jpg"><img src="images/mgallery-img4.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/wedding-gal3.jpg"><img src="images/wedding-gal3.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/wedding-gal5.jpg"><img src="images/wedding-gal5.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/wedding-gal6.jpg"><img src="images/wedding-gal6.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/wedding-gal7.jpg"><img src="images/wedding-gal7.jpg" alt=""></a></div>
+				<div class="col-sm-6 col-md-4 gallery-item"><a data-fancybox="gallery" href="images/wedding-gal8.jpg"><img src="images/wedding-gal8.jpg" alt=""></a></div>
+			</div>
+
+		</div>
+</section> -->
