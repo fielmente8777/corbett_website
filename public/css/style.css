@@ -625,6 +625,64 @@ ul.disc_list li{ margin: 10px 0; padding: 0 0 0 4px; line-height: 25px; font-wei
 .map_info{ display: flex; width: 100%; line-height: inherit;}
 .map_info iframe{ width: 100%; height: 550px; border: none; line-height: inherit; margin: 0; padding: 0;}
 
+.info_card_v2 {
+  border: 1px solid var(--borderColor);
+  padding: 30px;
+  height: 100%;
+  transition: all .3s ease-in-out;
+}
+
+/* Title */
+.info_card_v2 .title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Row (icon + text) */
+.info_row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+/* Icon */
+.info_row i {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  background: var(--lightColor);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Text */
+.info_row p {
+  margin: 0;
+  font-weight: 500;
+}
+
+.info_row p b {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.info_row span {
+  display: block;
+}
+
+/* Hover (independent, won't affect old classes) */
+.info_card_v2:hover {
+  background: var(--secondaryColor);
+}
+
+.info_card_v2:hover p,
+.info_card_v2:hover a:not(:hover) {
+  color: var(--whiteColor);
+}
 /*=============================
         Gallery page
 =============================*/

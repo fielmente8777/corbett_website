@@ -380,3 +380,35 @@ html { -webkit-text-size-adjust:none;}
 .add_info i{ margin: 0 auto 25px;}
 .add_info p b{ padding-top: 0;}
 }
+
+
+
+
+/* MATCH add_info MOBILE BEHAVIOUR */
+
+
+@media (max-width: 575px) {
+
+  .info_card_v2 {
+    padding: 18px;
+  }
+
+  .info_row {
+    gap: 8px;
+  }
+
+  .info_row i {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+
+  .info_row p {
+    font-size: 13px;
+    line-height: 21px;
+  }
+
+  .info_row p b {
+    font-size: 15px;
+  }
+}
