@@ -1,34 +1,113 @@
-.acc-item {
-  border-bottom: 1px solid rgba(223, 210, 21, 0.2);
-  padding: 10px 0;
+.footer__sec .item:last-child {
+    width: 300px;
+    min-width: 300px;
+    min-height: 400px; 
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+}
+.acc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    color: #AAB9C7 !important; 
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: color 0.3s ease; 
+    text-transform: uppercase;
 }
 
-.acc-header {
-  display: flex;
-  justify-content: space-between;
-  cursor: pointer;
-  font-weight: 600;
-  color: #fff;
+.acc-header:hover {
+    color: #f6f5f3 !important;
+}
+
+.acc-header span {
+    color: inherit; 
+    font-size: 12px;
 }
 
 .acc-body {
-  margin-top: 10px;
-  color: #FFCB24;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+    margin-top: 0;
 }
 
-.acc-body p {
-  display: flex;
-  gap: 10px;
-  margin: 6px 0;
-  color:#FFCB24;
+.acc-body.open {
+    max-height: 250px; 
 }
+
+.acc-content {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 10px;
+}
+
+.acc-body.open .acc-content {
+    opacity: 1;
+}
+
+
+.acc-content p {
+    margin: 0 0 10px 0 !important;
+}
+
+.acc-content p:last-child {
+    margin-bottom: 0 !important;
+}
+
 .contact-link {
-  display: flex;
-  gap: 10px;
-  color: #FFCB24;
-  text-decoration: none;
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    color: #FFCB24 !important; 
+    text-decoration: none;
+    font-size: 14px;
+    width: 100%;
+    white-space: normal; 
+    word-break: break-word;
 }
 
 .contact-link:hover {
-  opacity: 0.8;
+    opacity: 0.8;
+    text-decoration: underline !important;
+}
+
+/* Ensures all sub-elements stay Gold */
+.contact-link a, 
+.contact-link span {
+    color: #FFCB24 !important;
+    text-decoration: none;
+}
+
+/* 5. Icons - Small Size */
+.contact-link i {
+    flex: 0 0 18px; 
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-link i img {
+    width: 16px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.footer__sec .grid {
+    display: flex;
+    align-items: flex-start; 
+    justify-content: space-between;
+}
+
+.footer__sec {
+    min-height: 500px; 
+    display: block; 
 }
