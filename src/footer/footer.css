@@ -1,0 +1,34 @@
+.acc-item {
+  border-bottom: 1px solid rgba(223, 210, 21, 0.2);
+  padding: 10px 0;
+}
+
+.acc-header {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  font-weight: 600;
+  color: #fff;
+}
+
+.acc-body {
+  margin-top: 10px;
+  color: #FFCB24;
+}
+
+.acc-body p {
+  display: flex;
+  gap: 10px;
+  margin: 6px 0;
+  color:#FFCB24;
+}
+.contact-link {
+  display: flex;
+  gap: 10px;
+  color: #FFCB24;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  opacity: 0.8;
+}
