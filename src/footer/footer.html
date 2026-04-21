@@ -51,7 +51,7 @@
 				<div class="acc-item">
 					<div class="acc-header" (click)="toggleSection('individual')">
 						FOR INDIVIDUAL STAYS
-						<span>{{ openSection === 'individual' ? '⌃' : '⌄' }}</span>
+						<span class="arrow" [class.open]="openSection === 'individual'"></span>
 					</div>
 
 					<div class="acc-body" [class.open]="openSection === 'individual'">
@@ -90,7 +90,7 @@
 				<div class="acc-item">
 					<div class="acc-header" (click)="toggleSection('corporate')">
 						FOR CORPORATE BOOKINGS
-						<span>{{ openSection === 'corporate' ? '⌃' : '⌄' }}</span>
+						<span class="arrow" [class.open]="openSection === 'individual'"></span>
 					</div>
 
 					<div class="acc-body" [class.open]="openSection === 'corporate'">
@@ -131,7 +131,7 @@
 				<div class="acc-item">
 					<div class="acc-header" (click)="toggleSection('wedding')">
 						FOR WEDDING BOOKINGS
-						<span>{{ openSection === 'wedding' ? '⌃' : '⌄' }}</span>
+						<span class="arrow" [class.open]="openSection === 'individual'"></span>
 					</div>
 
 					<div class="acc-body" [class.open]="openSection === 'wedding'">
